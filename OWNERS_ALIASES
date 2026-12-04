@@ -1,0 +1,15 @@
+# See the OWNERS docs at https://go.k8s.io/owners
+
+aliases:
+  udpmux-reviewers:
+  - axel7born
+  - DockToFuture
+  - domdom82
+  - ScheererJ
+  - anluerz
+  udpmux-approvers:
+  - axel7born
+  - DockToFuture
+  - domdom82
+  - ScheererJ
+  - anluerz

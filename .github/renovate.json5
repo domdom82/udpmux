@@ -8,15 +8,18 @@
   ],
   "labels": ["kind/enhancement"],
   "postUpdateOptions": ["gomodTidy"],
+  "pinDigests": true,
   "separateMinorPatch": true,
   "packageRules": [
     {
       "matchDatasources": ["docker", "go-version"],
       "matchPackagePatterns": ["golang", "alpine"],
+      "matchUpdateTypes": ["minor", "patch", "digest"],
       "automerge": true
     },
     {
       "matchManagers": ["gomod"],
+      "matchUpdateTypes": ["patch", "digest"],
       "automerge": true
     },
     {
@@ -26,6 +29,16 @@
       matchPackageNames: [
         '/^github\\.com/gardener/',
       ],
+      "matchUpdateTypes": ["minor", "patch", "digest"],
+      "automerge": true
+    },
+    {
+      "matchManagers": ["github-actions"],
+      "matchPackagePatterns": [
+        "^actions/checkout$",
+        "^actions/setup-go$",
+      ],
+      "matchUpdateTypes": ["minor", "patch", "digest"],
       "automerge": true
     },
     {

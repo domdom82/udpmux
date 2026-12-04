@@ -1,5 +1,5 @@
 ## base
-FROM alpine:3.24.4 AS base
+FROM alpine:3.25.0 AS base
 
 RUN apk add --update iproute2-minimal \
     && \
